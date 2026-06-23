@@ -1,0 +1,35 @@
+# 编译输出目录
+bin/x64/
+bin/x64d/
+bin/x64dmiddle/
+bin/x64middle/
+# 临时/中间文件
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.res
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd
+*.meta
+*.tlog
+*.lastbuildstate
+
+# 可执行文件（按需保留或忽略）
+*.exe
+*.dll
+
+# ===== Visual Studio =====
+.vs/
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
